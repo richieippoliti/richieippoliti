@@ -1,9 +1,9 @@
-# Hi 👋, I'm Richie Ippoliti
+# Hey 👋, I'm Richie Ippoliti
 
 <div align="center">
 
-### 💻 Software Engineer from Long Island, NY
-### <span style="color: red;">🎓 Rising Junior at Cornell University, College of Engineering</span>
+### Incoming Software Engineer @ Datadog
+### <span style="color: red;">Senior at Cornell University, College of Engineering</span>
 
 </div>
 
