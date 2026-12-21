@@ -1,9 +1,9 @@
-Hey 👋, I'm Richie Ippoliti
+#Hey 👋, I'm Richie Ippoliti
 
 <div align="center">
 
-### Incoming Software Engineer @ Datadog
-### <span style="color: red;">Senior at Cornell University, College of Engineering</span>
+# Incoming Software Engineer @ Datadog
+# <span style="color: red;">Senior at Cornell University, College of Engineering</span>
 
 </div>
 
