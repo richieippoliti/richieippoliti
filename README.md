@@ -3,6 +3,7 @@ Hey 👋, I'm Richie Ippoliti
 
 
 Incoming Software Engineer @ Datadog
+
 Senior at Cornell University, College of Engineering
 
 </div>
