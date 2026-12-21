@@ -1,4 +1,4 @@
-##Hey 👋, I'm Richie Ippoliti
+###Hey 👋, I'm Richie Ippoliti
 
 <div align="center">
 
